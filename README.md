@@ -504,7 +504,7 @@ Tools are included based on:
 
 Suggestions are welcome!
 
-The easiest way is to [open a tool suggestion](https://github.com/redictor/Free-AI-Tools/issues/new?template=tool-suggestion.md): the template is already filled in, you just replace the placeholders.
+The easiest way is to [open a tool suggestion](https://github.com/redictor/Free-AI-Tools/issues/new?template=tool-suggestion.yml): fill out the form and confirm that you've read the contribution guidelines.
 
 If you want to edit the list directly:
 1. Fork the repository
