@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/tools-58-2ea44f?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=24292e" alt="Tools">
+  <img src="https://img.shields.io/badge/tools-49-2ea44f?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=24292e" alt="Tools">
   <img src="https://img.shields.io/github/stars/redictor/Free-AI-Tools?style=for-the-badge&logo=github&logoColor=white&labelColor=24292e&color=f1c40f" alt="GitHub stars">
   <img src="https://img.shields.io/github/last-commit/redictor/Free-AI-Tools?style=for-the-badge&logo=git&logoColor=white&labelColor=24292e&color=8e44ad" alt="Last commit">
   <a href="https://github.com/redictor/Free-AI-Tools/issues/new?template=tool-suggestion.yml">
@@ -14,7 +14,7 @@
   </a>
 </p>
 
-> Last updated: November 2026
+> Last updated: December 2026
 
 ## A Brief Introduction
 
@@ -32,7 +32,6 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - [Coding](#coding)
 - [Research & Learning](#research--learning)
 - [Productivity & Automation](#productivity--automation)
-- [Presentation Tools](#presentation-tools)
 - [Extra Useful Tools](#extra-useful-tools)
 - [How This List Is Organized](#how-this-list-is-organized)
 - [Contributing](#contributing)
@@ -117,36 +116,27 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Rating:** 8.6/10
 - **Link:** https://quillbot.com
 
-### 11. Notion AI
-- **Category:** Writing and notes
-- **Best for:** note-taking, summaries, content drafting
-- **Why use it:** Notion AI is especially useful if you already live inside Notion. It helps turn rough notes into cleaner summaries, speeds up drafting, and makes it easier to organize ideas when you are juggling projects, docs, and planning in one place.
-- **Rating:** 8.9/10
-- **Link:** https://www.notion.so/product/ai
+<a name="12-copyai"></a>
 
-### 12. Copy.ai
+### 11. Copy.ai
 - **Category:** GTM AI platform
 - **Best for:** sales and marketing workflows, prospecting, repurposing content
-- **Why use it:** Copy.ai started as a copywriting tool but is now a go-to-market AI platform that automates sales and marketing workflows, from lead research to personalized outreach. Acquired by Fullcast in 2025. Free plan available.
+- **Why use it:** Copy.ai started as a copywriting tool but is now a go-to-market AI platform that automates sales and marketing workflows, from lead research to personalized outreach. Acquired by Fullcast in 2025. Standalone free tools are available; check current pricing for access to the full GTM platform.
 - **Rating:** 8.2/10
 - **Link:** https://www.copy.ai
 
-### 13. Writesonic
-[Attention please! Paid plans only: from $79/month]
-- **Category:** SEO content and AI search visibility
-- **Best for:** SEO articles, tracking brand mentions in AI search
-- **Why use it:** Writesonic combines SEO article writing with tools that track how your brand appears in answers from ChatGPT, Perplexity, and Google AI Overviews. Useful for marketers who care about both classic search and AI search.
-- **Rating:** 8.4/10
-- **Link:** https://writesonic.com
+<a name="14-wordtune"></a>
 
-### 14. Wordtune
+### 12. Wordtune
 - **Category:** Writing assistant
 - **Best for:** improving tone and readability
 - **Why use it:** Wordtune is helpful when your text is already decent but needs to sound cleaner, smoother, or more natural. It is good for polishing wording rather than generating full pieces from scratch.
 - **Rating:** 8.3/10
 - **Link:** https://www.wordtune.com
 
-### 15. Humanize-Text
+<a name="15-humanize-text"></a>
+
+### 13. Humanize-Text
 - **Category:** Open-source writing toolkit
 - **Best for:** configurable multi-stage rewriting
 - **Why use it:** Humanize-Text provides inspectable Python implementations of four text-humanization approaches, including a pipeline that combines LLM rewriting with cross-engine translation.
@@ -158,7 +148,9 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 ## Image Generation & Design
 
-### 16. Midjourney
+<a name="16-midjourney"></a>
+
+### 14. Midjourney
 [Attention please! Paid plans only: from $10/month]
 - **Category:** Image generation
 - **Best for:** high-quality artistic visuals
@@ -166,53 +158,57 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Rating:** 9.4/10
 - **Link:** https://www.midjourney.com
 
-### 17. Leonardo AI
+<a name="17-leonardo-ai"></a>
+
+### 15. Leonardo AI
 - **Category:** Image generation
 - **Best for:** design assets, concept art, game visuals
 - **Why use it:** Leonardo AI gives you a bit more flexibility when you need assets that feel tailored to a project. It is popular for design work, game-related visuals, and creative experimentation where control matters as much as style.
 - **Rating:** 9.0/10
 - **Link:** https://leonardo.ai
 
-### 18. Adobe Firefly
+<a name="18-adobe-firefly"></a>
+
+### 16. Adobe Firefly
 - **Category:** Design AI
 - **Best for:** graphics, commercial-friendly creative work
 - **Why use it:** Firefly makes the most sense for people already using Adobe products. It fits neatly into existing creative workflows and is useful when you want AI features without leaving the tools you already know.
 - **Rating:** 8.7/10
 - **Link:** https://firefly.adobe.com
 
-### 19. Canva
+<a name="19-canva"></a>
+
+### 17. Canva
 - **Category:** Design platform
 - **Best for:** social posts, simple graphics, quick designs
 - **Why use it:** Canva is popular because it makes design accessible even if you are not a designer. It is fast, simple, and practical for creating social media graphics, presentations, simple brand assets, and everyday visual content.
 - **Rating:** 9.1/10
 - **Link:** https://www.canva.com
 
-### 20. Ideogram
+<a name="20-ideogram"></a>
+
+### 18. Ideogram
 - **Category:** Image generation
 - **Best for:** visuals with text
 - **Why use it:** Ideogram stands out because it handles text inside images better than many other image tools. That makes it especially useful for posters, covers, thumbnails, and other designs where typography matters.
 - **Rating:** 8.8/10
 - **Link:** https://ideogram.ai
 
-### 21. Playground
+<a name="21-playground"></a>
+
+### 19. Playground
 - **Category:** AI design platform
 - **Best for:** template-based graphics with AI image generation
-- **Why use it:** Playground (formerly Playground AI) combines AI image generation with a browser editor, templates, text overlays, and background removal. The free tier is limited (10 images per 3 hours), so it works best as a quick design tool rather than a free image generator.
+- **Why use it:** Playground (formerly Playground AI) combines AI image generation with a browser editor, templates, text overlays, and background removal. The free tier is limited: PGv3 allows five images per rolling three hours, with separate limits for other models and downloads.
 - **Rating:** 8.4/10
-- **Link:** https://playground.com
+- **Link:** https://playgroundai.com/design
 
-### 22. PhotoRestore.ai
-- **Category:** Photo restoration & enhancement
-- **Best for:** restoring old, damaged, or faded photos
-- **Why use it:** PhotoRestore.ai uses AI to automatically repair scratches, tears, fading, and damage in old photos. It also colorizes black-and-white images. If you have old family photos or historical images that need rescuing, this is one of the simplest and fastest ways to do it without any manual editing.
-- **Rating:** 9.0/10
-- **Link:** https://photorestore.ai<br>
-[Thanks [futurearrived](https://github.com/futurearrived)]
+<a name="23-reletter"></a>
 
-### 23. Reletter
+### 20. Reletter
 - **Category:** AI image text editor
 - **Best for:** editing text in screenshots, menus, and product images
-- **Why use it:** Reletter lets you edit existing text in images without recreating the entire design. It supports English and Chinese text, with free basic editing and watermarked previews. Watermark-free downloads and advanced AI edits require paid credits.
+- **Why use it:** Reletter lets you edit existing text in images without recreating the entire design. Standard OCR editing and watermarked previews are free. Watermark-free PNG downloads and Pro AI redraw require paid credits.
 - **Rating:** 8.2/10
 - **Link:** https://aiedittextinimage.com/<br>
 [Thanks [Berry-hcy](https://github.com/Berry-hcy)]
@@ -221,35 +217,27 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 ## Video
 
-### 24. Runway
-- **Category:** AI video
-- **Best for:** video generation and editing
-- **Why use it:** Runway is one of the best-known names in AI video for a reason. It is useful for both generating clips and speeding up editing tasks, which makes it valuable for creators who want to experiment quickly without losing too much control.
-- **Rating:** 9.2/10
-- **Link:** https://runwayml.com
+<a name="26-capcut"></a>
 
-### 25. Pika
-- **Category:** AI video
-- **Best for:** short creative video generation
-- **Why use it:** Pika is a good fit when you want fast, visually interesting clips without overcomplicating the process. It is especially useful for short-form content, ideas, and testing creative concepts before spending more time on production.
-- **Rating:** 8.8/10
-- **Link:** https://pika.art
-
-### 26. CapCut
+### 21. CapCut
 - **Category:** Video editor
 - **Best for:** editing short-form content
 - **Why use it:** CapCut is practical, fast, and beginner-friendly, which is why so many people use it for short videos. It helps with editing, captions, and social-first content without demanding a steep learning curve.
 - **Rating:** 9.0/10
 - **Link:** https://www.capcut.com
 
-### 27. Descript
+<a name="27-descript"></a>
+
+### 22. Descript
 - **Category:** Video and podcast editing
 - **Best for:** editing by text, screen recordings, voice cleanup
-- **Why use it:** Descript is useful because it simplifies editing in a way that feels intuitive, especially for spoken content. If you work with podcasts, voiceovers, tutorials, or recorded interviews, it can save a lot of time.
+- **Why use it:** Descript is useful because it simplifies editing in a way that feels intuitive, especially for spoken content. If you work with podcasts, voiceovers, tutorials, or recorded interviews, it can save a lot of time. Free includes 60 media minutes per month; the 100 AI credits are a one-time allowance.
 - **Rating:** 8.9/10
 - **Link:** https://www.descript.com
 
-### 28. Synthesia
+<a name="28-synthesia"></a>
+
+### 23. Synthesia
 - **Category:** AI avatar video
 - **Best for:** explainer and training videos
 - **Why use it:** Synthesia is designed for people who need polished talking-head style videos without filming themselves. It is especially practical for training content, onboarding, explainers, and business presentations.
@@ -260,35 +248,36 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 ## Audio
 
-### 29. ElevenLabs
+<a name="29-elevenlabs"></a>
+
+### 24. ElevenLabs
 - **Category:** Voice AI
 - **Best for:** text-to-speech, voiceovers
 - **Why use it:** ElevenLabs is one of the strongest tools for realistic voice generation. It is especially useful for narration, videos, demos, and projects where robotic-sounding audio would immediately ruin the result.
 - **Rating:** 9.5/10
 - **Link:** https://elevenlabs.io
 
-### 30. Otter
+<a name="30-otter"></a>
+
+### 25. Otter
 - **Category:** Transcription
 - **Best for:** meetings, lecture notes, call summaries
 - **Why use it:** Otter is practical because it turns spoken conversations into searchable notes with very little effort. It is useful for meetings, interviews, classes, and any situation where writing everything down manually would be a waste of time.
 - **Rating:** 8.9/10
 - **Link:** https://otter.ai
 
-### 31. Murf
-- **Category:** Voice generator
-- **Best for:** presentations, narration, voice content
-- **Why use it:** Murf is a solid option for people who need clean voice output for presentations or content without setting up a complicated audio workflow. It is easy to use and good for professional-style narration.
-- **Rating:** 8.3/10
-- **Link:** https://murf.ai
+<a name="32-suno"></a>
 
-### 32. Suno
+### 26. Suno
 - **Category:** AI music
 - **Best for:** generating songs and music ideas
-- **Why use it:** Suno is fun to use, but it is also surprisingly capable when you want quick music concepts. It works well for experimentation, demos, personal projects, and creative play without requiring music production skills.
+- **Why use it:** Suno generates songs from prompts and is useful for exploring musical ideas without production skills. The free plan offers 50 generation credits per day for personal, non-commercial use. Free accounts get up to seven trial downloads in total; listening and sharing on Suno remain available afterward.
 - **Rating:** 8.8/10
 - **Link:** https://suno.com
 
-### 33. Auphonic
+<a name="33-auphonic"></a>
+
+### 27. Auphonic
 - **Category:** Audio enhancement
 - **Best for:** podcasts and voice cleanup
 - **Why use it:** Auphonic is useful because it handles the kind of cleanup that normally takes extra time and attention. It is especially helpful for podcasting, interviews, and voice recordings that need to sound cleaner with minimal effort.
@@ -299,51 +288,58 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 ## Coding
 
-### 34. GitHub Copilot
+<a name="34-github-copilot"></a>
+
+### 28. GitHub Copilot
 - **Category:** Coding assistant
 - **Best for:** code suggestions, boilerplate, productivity
 - **Why use it:** GitHub Copilot is popular because it genuinely speeds up everyday coding. It is especially helpful for boilerplate, repetitive tasks, and getting unstuck when you already know roughly what you want to build.
 - **Rating:** 9.3/10
 - **Link:** https://github.com/features/copilot
 
-### 35. Cursor
+<a name="35-cursor"></a>
+
+### 29. Grok Build (formerly Cursor)
 - **Category:** AI code editor
 - **Best for:** AI-assisted development workflows
-- **Why use it:** Cursor has become popular because it makes AI feel built into the coding process rather than bolted on. It is useful for editing, refactoring, navigating code, and staying inside one workflow while getting AI help.
+- **Why use it:** Grok Build is the desktop coding environment formerly known as Cursor. Use it to navigate, edit, and refactor code with agent assistance. The free Grok plan includes limited Grok Build agent requests.
 - **Rating:** 9.1/10
-- **Link:** https://www.cursor.com
+- **Link:** https://grok.com/product/build
 
-### 36. Replit
-- **Category:** Online coding platform
-- **Best for:** quick prototyping and browser-based development
-- **Why use it:** Replit is great when you want to start building immediately without worrying about local setup. It is especially useful for small projects, experiments, learning, and fast prototypes you want to share quickly.
-- **Rating:** 8.6/10
-- **Link:** https://replit.com
+<a name="37-devin-desktop-formerly-windsurf--codeium"></a>
 
-### 37. Devin Desktop (formerly Windsurf / Codeium)
+### 30. Devin Desktop (formerly Windsurf / Codeium)
 - **Category:** AI code editor
 - **Best for:** agentic coding, managing local and cloud coding agents
 - **Why use it:** Devin Desktop is a full IDE with autocomplete and debugging, built around AI agents that can plan and make multi-file changes for you. It lets you run and review several coding agents from one place. Free plan available.
 - **Rating:** 8.7/10
 - **Link:** https://devin.ai/desktop
 
-### 38. YYLO
+<a name="38-yylo"></a>
+
+### 31. YYLO
 - **Category:** Open-source coding agent orchestrator (CLI)
 - **Best for:** orchestrating CLI coding agents with validation and merge boundaries
-- **Why use it:** YYLO runs several AI coding agents in parallel, each in its own Git worktree, and merges their results after validation. Aimed at advanced developers.
+- **Why use it:** YYLO helps coordinate coding agents in a shared workspace. Simple mode uses one shared checkout. Advanced mode supports isolated Git worktrees and a managed merge workflow.
 - **Rating:** Community project
 - **Link:** https://github.com/yylo-dev/yylo<br>
 [Thanks [InsightFactoryAPP](https://github.com/InsightFactoryAPP)]
 
-### 39. Agent QA
+<a name="33-agent-qa"></a>
+<a name="39-agent-qa"></a>
+
+### 32. Agent QA
 - **Category:** AI testing tool for web and mobile apps
 - **Best for:** checking app user flows after code changes
 - **Why use it:** Agent QA lets you write tests for web, Android, and iOS apps in plain language. When a step fails, it re-checks the screen and tries another way, and it learns from past runs. Free to use; you connect your own AI model, which may cost extra. Aimed at developers.
-- **Rating:** Community project (source-available, FSL license)
+- **Rating:** Community project
 - **Link:** https://github.com/vostride/agent-qa<br>
 [Thanks [pranshuchittora](https://github.com/pranshuchittora)]
 
-### 40. deed.page
+<a name="34-deedpage"></a>
+<a name="40-deedpage"></a>
+
+### 33. deed.page
 - **Category:** Static hosting for AI agents
 - **Best for:** publishing AI-generated websites and prototypes
 - **Why use it:** deed.page lets AI coding agents publish static websites to permanent public URLs using a simple API or MCP server. It supports HTML, CSS, JavaScript, and images, with no sign-up required. The free plan includes up to 25 sites.
@@ -351,7 +347,10 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://deed.page<br>
 [Thanks [f-o-x11](https://github.com/f-o-x11)]
 
-### 41. Akii SEO & AI Search Optimizer
+<a name="35-akii-seo--ai-search-optimizer"></a>
+<a name="41-akii-seo--ai-search-optimizer"></a>
+
+### 34. Akii SEO & AI Search Optimizer
 - **Category:** Open-source SEO toolkit for Claude Code
 - **Best for:** website audits, SEO optimization, content planning
 - **Why use it:** Akii is a free Claude Code plugin that helps developers audit websites, find broken links, optimize content, and generate structured data. It also supports keyword research and AI search optimization. Requires Claude Code access.
@@ -359,7 +358,10 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer<br>
 [Thanks [akii-technologies](https://github.com/akii-technologies)]
 
-### 42. Geonode MCP Server
+<a name="36-geonode-mcp-server"></a>
+<a name="42-geonode-mcp-server"></a>
+
+### 35. Geonode MCP Server
 - **Category:** Web scraping MCP server
 - **Best for:** web research, data extraction, AI agent workflows
 - **Why use it:** Geonode connects AI assistants and coding agents to web scraping tools through MCP. It supports page extraction, web search, and website crawling. Basic extraction is free without an API key, while advanced features require authenticated access.
@@ -371,131 +373,166 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 ## Research & Learning
 
-### 43. Gemini Notebook (formerly NotebookLM)
+<a name="38-gemini-notebook-formerly-notebooklm"></a>
+<a name="43-gemini-notebook-formerly-notebooklm"></a>
+
+### 36. Gemini Notebook (formerly NotebookLM)
 - **Category:** Research assistant
 - **Best for:** working with your own notes and sources
 - **Why use it:** Gemini Notebook (renamed from NotebookLM in July 2026) is especially useful when your research depends on material you already have. It helps turn notes, documents, and sources into something easier to explore, summarize, and learn from.
 - **Rating:** 9.0/10
 - **Link:** https://notebooklm.google
 
-### 44. Elicit
+<a name="39-elicit"></a>
+<a name="44-elicit"></a>
+
+### 37. Elicit
 - **Category:** Research tool
 - **Best for:** academic search and literature review
 - **Why use it:** Elicit is helpful when you need to work through research papers more efficiently. It is designed for structured research tasks, which makes it useful for students, analysts, and anyone doing literature-heavy work.
 - **Rating:** 8.7/10
 - **Link:** https://elicit.com
 
-### 45. Consensus
+<a name="40-consensus"></a>
+<a name="45-consensus"></a>
+
+### 38. Consensus
 - **Category:** Research search engine
 - **Best for:** evidence-based questions and academic topics
 - **Why use it:** Consensus stands out because it is centered around research papers instead of general web content. It is useful when you want answers that feel more grounded in studies than in random articles or opinions.
 - **Rating:** 8.7/10
 - **Link:** https://consensus.app
 
-### 46. ChatPDF
+<a name="41-chatpdf"></a>
+<a name="46-chatpdf"></a>
+
+### 39. ChatPDF
 - **Category:** PDF assistant
 - **Best for:** asking questions about documents
 - **Why use it:** ChatPDF is simple, practical, and easy to understand. It is useful when you have a document but do not want to read the whole thing line by line before finding the parts that matter.
 - **Rating:** 8.8/10
 - **Link:** https://www.chatpdf.com
 
-### 47. Wolfram Alpha
+<a name="42-wolfram-alpha"></a>
+<a name="47-wolfram-alpha"></a>
+
+### 40. Wolfram Alpha
 - **Category:** Computational knowledge engine
 - **Best for:** math, data, technical queries
 - **Why use it:** Wolfram Alpha is especially strong for questions that need computation instead of conversation. It is a dependable tool for math, formulas, structured facts, and technical lookups where accuracy matters more than style.
 - **Rating:** 8.9/10
 - **Link:** https://www.wolframalpha.com
 
-### 48. InnerCanvas
-- **Category:** AI drawing reflection tool
-- **Best for:** private self-reflection through guided drawing exercises (adults only, not a diagnosis)
-- **Why use it:** InnerCanvas turns classic drawing exercises like House-Tree-Person into AI reflection reports that separate what's visible in the drawing from questions worth exploring. A private self-reflection tool, not a diagnosis. Free to try.
-- **Rating:** 8.4/10
-- **Link:** https://innercanvas.app<br>
-[Thanks [happynocode](https://github.com/happynocode)]
-
 ---
 
 ## Productivity & Automation
 
-### 49. Zapier
+<a name="43-zapier"></a>
+<a name="49-zapier"></a>
+<a name="44-zapier"></a>
+
+### 41. Zapier
 - **Category:** Automation
 - **Best for:** connecting apps and automating tasks
 - **Why use it:** Zapier is useful because it removes repetitive work without needing heavy technical skills. It is a practical choice for connecting common apps and saving time on routine processes that would otherwise be manual.
 - **Rating:** 9.1/10
 - **Link:** https://zapier.com
 
-### 50. Make
+<a name="44-make"></a>
+<a name="50-make"></a>
+<a name="45-make"></a>
+
+### 42. Make
 - **Category:** Automation
 - **Best for:** visual workflow building
 - **Why use it:** Make is powerful for people who want more flexibility in how automations are built. It is a good choice when you want workflows that are more visual and customizable than simple one-step connections.
 - **Rating:** 9.0/10
 - **Link:** https://www.make.com
 
-### 51. ChatSequel
+<a name="45-chatsequel"></a>
+<a name="51-chatsequel"></a>
+<a name="46-chatsequel"></a>
+
+### 43. ChatSequel
 - **Category:** ChatGPT workflow extension
 - **Best for:** automatic conversation continuation, long chats, context handoff
 - **Why use it:** ChatSequel is a free Chrome extension that automatically continues ChatGPT conversations after a customizable delay. It offers per-tab controls, continuation limits, and a context handoff feature for starting new chats. No ads, but it still follows ChatGPT's usage limits.
 - **Rating:** 8.1/10
-- **Link:** https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj<br>
+- **Link:** https://chromewebstore.google.com/detail/chatsequel-chatgpt-auto-c/cdkihfdcmchokmfbpeglffiiknmmjdcj<br>
 [Thanks [lamama9](https://github.com/lamama9)]
 
-### 52. Taskade
+<a name="46-taskade"></a>
+<a name="52-taskade"></a>
+<a name="47-taskade"></a>
+
+### 44. Taskade
 - **Category:** Productivity
 - **Best for:** task management, outlines, collaboration
-- **Why use it:** Taskade is helpful for people who want notes, task planning, and AI help in one place. It works well for lightweight project organization without feeling overly heavy or corporate.
+- **Why use it:** Taskade combines project planning and collaboration with tools to build apps. The free plan covers basic projects and hosting for up to three apps. Published apps stay live if you run out of AI credits. Free users can earn AI credits through referrals or social actions, but there is no automatic monthly refill.
 - **Rating:** 8.3/10
 - **Link:** https://www.taskade.com
 
-### 53. Mem
+<a name="47-mem"></a>
+<a name="53-mem"></a>
+<a name="48-mem"></a>
+
+### 45. Mem
+
+> ⚠️ **Mem shuts down on January 15, 2027.** Notes become read-only on December 18, 2026. [Export your notes](https://help.mem.ai/migration) before access ends.
+
 - **Category:** Notes and organization
 - **Best for:** connected note-taking
-- **Why use it:** Mem is useful for capturing thoughts quickly and making them easier to find later. It is a good fit for people who want note-taking to feel lighter, smarter, and less rigid than traditional systems.
+- **Why use it:** Mem is a connected notes app. This entry is staying up until shutdown so existing users can find the export instructions.
 - **Rating:** 8.1/10
 - **Link:** https://mem.ai
 
-### 54. Tana
+<a name="48-tana-outliner"></a>
+<a name="54-tana"></a>
+<a name="49-tana-outliner"></a>
+
+### 46. Tana Outliner
 - **Category:** Knowledge management
 - **Best for:** structured notes and workflows
 - **Why use it:** Tana is a strong option for people who like building structured systems around their thinking. It is especially useful for advanced note-takers, researchers, and people who treat information organization as part of their workflow.
 - **Rating:** 8.4/10
-- **Link:** https://tana.inc
-
----
-
-## Presentation Tools
-
-### 55. Gamma
-- **Category:** Presentation maker
-- **Best for:** fast decks and docs
-- **Why use it:** Gamma is useful when you want to turn rough ideas into something presentable quickly. It is a good choice for people who need speed and clarity more than full manual control over every visual detail.
-- **Rating:** 8.8/10
-- **Link:** https://gamma.app
+- **Link:** https://outliner.tana.inc/
 
 ---
 
 ## Extra Useful Tools
 
-### 56. Character.AI
+<a name="49-characterai"></a>
+<a name="56-characterai"></a>
+<a name="50-characterai"></a>
+
+### 47. Character.AI
 - **Category:** Conversational AI (18+)
 - **Best for:** entertainment, roleplay, interactive storytelling
 - **Why use it:** Character.AI is built around roleplay and creative interaction with AI characters rather than productivity. Open-ended chats are available to adults only; users under 18 lost access in late 2025.
 - **Rating:** 7.9/10
 - **Link:** https://character.ai
 
-### 57. Poe
+<a name="50-poe"></a>
+<a name="57-poe"></a>
+<a name="51-poe"></a>
+
+### 48. Poe
 - **Category:** AI platform
 - **Best for:** trying multiple models in one place
 - **Why use it:** Poe is convenient because it gives you access to different models without making you jump between multiple separate tools. It is especially useful for comparison, experimentation, and casual multi-model use.
 - **Rating:** 8.4/10
 - **Link:** https://poe.com
 
-### 58. Pi
+<a name="51-pi"></a>
+<a name="58-pi"></a>
+<a name="52-pi"></a>
+
+### 49. Pi
 - **Category:** Conversational AI
 - **Best for:** friendly, low-pressure everyday conversation
-- **Why use it:** Pi is designed for warm, supportive dialogue rather than productivity tasks. Note that development has slowed since most of Inflection's team moved to Microsoft in 2024, and usage limits apply.
+- **Why use it:** Pi is designed for friendly, low-pressure conversations. It also supports notes, to-dos, and reminders.
 - **Rating:** 8.0/10
-- **Link:** https://pi.ai
+- **Link:** https://hey.pi.ai/
 
 ---
 
@@ -537,6 +574,6 @@ Please keep submissions:
 ---
 
 <p align="center">
-  Made with ❤️ by <a href="https://github.com/redictor">redictor</a><br>
+  Made by <a href="https://github.com/redictor">redictor</a> · 2026<br>
   <sub>Contributors: <a href="https://github.com/Kayvan-Zahiri">Kayvan-Zahiri</a> · <a href="https://github.com/fendouai">fendouai</a> · <a href="https://github.com/futurearrived">futurearrived</a> · <a href="https://github.com/happynocode">happynocode</a> · <a href="https://github.com/InsightFactoryAPP">InsightFactoryAPP</a> · <a href="https://github.com/pranshuchittora">pranshuchittora</a> · <a href="https://github.com/yumaheymans">yumaheymans</a> · <a href="https://github.com/f-o-x11">f-o-x11</a> · <a href="https://github.com/akii-technologies">akii-technologies</a> · <a href="https://github.com/Berry-hcy">Berry-hcy</a> · <a href="https://github.com/geonode-fleet-agents">geonode-fleet-agents</a> · <a href="https://github.com/lamama9">lamama9</a></sub>
 </p>
