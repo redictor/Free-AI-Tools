@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/tools-50-2ea44f?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=24292e" alt="Tools">
+  <img src="https://img.shields.io/badge/tools-51-2ea44f?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=24292e" alt="Tools">
   <img src="https://img.shields.io/github/stars/redictor/Free-AI-Tools?style=for-the-badge&logo=github&logoColor=white&labelColor=24292e&color=f1c40f" alt="GitHub stars">
   <img src="https://img.shields.io/github/last-commit/redictor/Free-AI-Tools?style=for-the-badge&logo=git&logoColor=white&labelColor=24292e&color=8e44ad" alt="Last commit">
   <a href="https://github.com/redictor/Free-AI-Tools/issues/new?template=tool-suggestion.yml">
@@ -30,6 +30,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - [Video](#video)
 - [Audio](#audio)
 - [Coding](#coding)
+- [Marketing & Sales](#marketing--sales)
 - [Research & Learning](#research--learning)
 - [Productivity & Automation](#productivity--automation)
 - [Extra Useful Tools](#extra-useful-tools)
@@ -379,57 +380,69 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 ---
 
+## Marketing & Sales
+
+### 37. FairValid MCP
+- **Category:** Email verification and work-contact discovery
+- **Best for:** verifying existing email addresses and finding verified work contacts with FairMatch
+- **Why use it:** FairValid connects to AI assistants through MCP so you can verify addresses and look up work contacts without switching tools. A FairValid workspace includes 300 shared free credits per month. A completed valid or invalid check costs 1 credit, and a newly unlocked verified work email costs 4. A FairValid account is required.
+- **Rating:** Not rated
+- **Link:** https://fairvalid.com/help/mcp<br>
+[Thanks [djmoonlitse-gif](https://github.com/djmoonlitse-gif)]
+
+---
+
 ## Research & Learning
 
+<a name="37-gemini-notebook-formerly-notebooklm"></a>
 <a name="36-gemini-notebook-formerly-notebooklm"></a>
-<a name="38-gemini-notebook-formerly-notebooklm"></a>
 <a name="43-gemini-notebook-formerly-notebooklm"></a>
 
-### 37. Gemini Notebook (formerly NotebookLM)
+### 38. Gemini Notebook (formerly NotebookLM)
 - **Category:** Research assistant
 - **Best for:** working with your own notes and sources
 - **Why use it:** Gemini Notebook (renamed from NotebookLM in July 2026) is especially useful when your research depends on material you already have. It helps turn notes, documents, and sources into something easier to explore, summarize, and learn from.
 - **Rating:** 9.0/10
 - **Link:** https://notebooklm.google
 
+<a name="38-elicit"></a>
 <a name="37-elicit"></a>
-<a name="39-elicit"></a>
 <a name="44-elicit"></a>
 
-### 38. Elicit
+### 39. Elicit
 - **Category:** Research tool
 - **Best for:** academic search and literature review
 - **Why use it:** Elicit is helpful when you need to work through research papers more efficiently. It is designed for structured research tasks, which makes it useful for students, analysts, and anyone doing literature-heavy work.
 - **Rating:** 8.7/10
 - **Link:** https://elicit.com
 
+<a name="39-consensus"></a>
 <a name="38-consensus"></a>
-<a name="40-consensus"></a>
 <a name="45-consensus"></a>
 
-### 39. Consensus
+### 40. Consensus
 - **Category:** Research search engine
 - **Best for:** evidence-based questions and academic topics
 - **Why use it:** Consensus stands out because it is centered around research papers instead of general web content. It is useful when you want answers that feel more grounded in studies than in random articles or opinions.
 - **Rating:** 8.7/10
 - **Link:** https://consensus.app
 
+<a name="40-chatpdf"></a>
 <a name="39-chatpdf"></a>
-<a name="41-chatpdf"></a>
 <a name="46-chatpdf"></a>
 
-### 40. ChatPDF
+### 41. ChatPDF
 - **Category:** PDF assistant
 - **Best for:** asking questions about documents
 - **Why use it:** ChatPDF is simple, practical, and easy to understand. It is useful when you have a document but do not want to read the whole thing line by line before finding the parts that matter.
 - **Rating:** 8.8/10
 - **Link:** https://www.chatpdf.com
 
+<a name="41-wolfram-alpha"></a>
 <a name="40-wolfram-alpha"></a>
-<a name="42-wolfram-alpha"></a>
 <a name="47-wolfram-alpha"></a>
 
-### 41. Wolfram Alpha
+### 42. Wolfram Alpha
 - **Category:** Computational knowledge engine
 - **Best for:** math, data, technical queries
 - **Why use it:** Wolfram Alpha is especially strong for questions that need computation instead of conversation. It is a dependable tool for math, formulas, structured facts, and technical lookups where accuracy matters more than style.
@@ -440,36 +453,36 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 ## Productivity & Automation
 
+<a name="42-zapier"></a>
 <a name="41-zapier"></a>
-<a name="43-zapier"></a>
 <a name="49-zapier"></a>
 <a name="44-zapier"></a>
 
-### 42. Zapier
+### 43. Zapier
 - **Category:** Automation
 - **Best for:** connecting apps and automating tasks
 - **Why use it:** Zapier is useful because it removes repetitive work without needing heavy technical skills. It is a practical choice for connecting common apps and saving time on routine processes that would otherwise be manual.
 - **Rating:** 9.1/10
 - **Link:** https://zapier.com
 
+<a name="43-make"></a>
 <a name="42-make"></a>
-<a name="44-make"></a>
 <a name="50-make"></a>
 <a name="45-make"></a>
 
-### 43. Make
+### 44. Make
 - **Category:** Automation
 - **Best for:** visual workflow building
 - **Why use it:** Make is powerful for people who want more flexibility in how automations are built. It is a good choice when you want workflows that are more visual and customizable than simple one-step connections.
 - **Rating:** 9.0/10
 - **Link:** https://www.make.com
 
+<a name="44-chatsequel"></a>
 <a name="43-chatsequel"></a>
-<a name="45-chatsequel"></a>
 <a name="51-chatsequel"></a>
 <a name="46-chatsequel"></a>
 
-### 44. ChatSequel
+### 45. ChatSequel
 - **Category:** ChatGPT workflow extension
 - **Best for:** automatic conversation continuation, long chats, context handoff
 - **Why use it:** ChatSequel is a free Chrome extension that automatically continues ChatGPT conversations after a customizable delay. It offers per-tab controls, continuation limits, and a context handoff feature for starting new chats. No ads, but it still follows ChatGPT's usage limits.
@@ -477,24 +490,24 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://chromewebstore.google.com/detail/chatsequel-chatgpt-auto-c/cdkihfdcmchokmfbpeglffiiknmmjdcj<br>
 [Thanks [lamama9](https://github.com/lamama9)]
 
+<a name="45-taskade"></a>
 <a name="44-taskade"></a>
-<a name="46-taskade"></a>
 <a name="52-taskade"></a>
 <a name="47-taskade"></a>
 
-### 45. Taskade
+### 46. Taskade
 - **Category:** Productivity
 - **Best for:** task management, outlines, collaboration
 - **Why use it:** Taskade combines project planning and collaboration with tools to build apps. The free plan covers basic projects and hosting for up to three apps. Published apps stay live if you run out of AI credits. Free users can earn AI credits through referrals or social actions, but there is no automatic monthly refill.
 - **Rating:** 8.3/10
 - **Link:** https://www.taskade.com
 
+<a name="46-mem"></a>
 <a name="45-mem"></a>
-<a name="47-mem"></a>
 <a name="53-mem"></a>
 <a name="48-mem"></a>
 
-### 46. Mem
+### 47. Mem
 
 > ⚠️ **Mem shuts down on January 15, 2027.** Notes become read-only on December 18, 2026. [Export your notes](https://help.mem.ai/migration) before access ends.
 
@@ -504,12 +517,12 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Rating:** 8.1/10
 - **Link:** https://mem.ai
 
+<a name="47-tana-outliner"></a>
 <a name="46-tana-outliner"></a>
-<a name="48-tana-outliner"></a>
 <a name="54-tana"></a>
 <a name="49-tana-outliner"></a>
 
-### 47. Tana Outliner
+### 48. Tana Outliner
 - **Category:** Knowledge management
 - **Best for:** structured notes and workflows
 - **Why use it:** Tana is a strong option for people who like building structured systems around their thinking. It is especially useful for advanced note-takers, researchers, and people who treat information organization as part of their workflow.
@@ -520,36 +533,36 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 ## Extra Useful Tools
 
+<a name="48-characterai"></a>
 <a name="47-characterai"></a>
-<a name="49-characterai"></a>
 <a name="56-characterai"></a>
 <a name="50-characterai"></a>
 
-### 48. Character.AI
+### 49. Character.AI
 - **Category:** Conversational AI (18+)
 - **Best for:** entertainment, roleplay, interactive storytelling
 - **Why use it:** Character.AI is built around roleplay and creative interaction with AI characters rather than productivity. Open-ended chats are available to adults only; users under 18 lost access in late 2025.
 - **Rating:** 7.9/10
 - **Link:** https://character.ai
 
+<a name="49-poe"></a>
 <a name="48-poe"></a>
-<a name="50-poe"></a>
 <a name="57-poe"></a>
 <a name="51-poe"></a>
 
-### 49. Poe
+### 50. Poe
 - **Category:** AI platform
 - **Best for:** trying multiple models in one place
 - **Why use it:** Poe is convenient because it gives you access to different models without making you jump between multiple separate tools. It is especially useful for comparison, experimentation, and casual multi-model use.
 - **Rating:** 8.4/10
 - **Link:** https://poe.com
 
+<a name="50-pi"></a>
 <a name="49-pi"></a>
-<a name="51-pi"></a>
 <a name="58-pi"></a>
 <a name="52-pi"></a>
 
-### 50. Pi
+### 51. Pi
 - **Category:** Conversational AI
 - **Best for:** friendly, low-pressure everyday conversation
 - **Why use it:** Pi is designed for friendly, low-pressure conversations. It also supports notes, to-dos, and reminders.
@@ -597,5 +610,5 @@ Please keep submissions:
 
 <p align="center">
   Made by <a href="https://github.com/redictor">redictor</a> · 2026<br>
-  <sub>Contributors: <a href="https://github.com/Kayvan-Zahiri">Kayvan-Zahiri</a> · <a href="https://github.com/fendouai">fendouai</a> · <a href="https://github.com/futurearrived">futurearrived</a> · <a href="https://github.com/happynocode">happynocode</a> · <a href="https://github.com/InsightFactoryAPP">InsightFactoryAPP</a> · <a href="https://github.com/pranshuchittora">pranshuchittora</a> · <a href="https://github.com/yumaheymans">yumaheymans</a> · <a href="https://github.com/f-o-x11">f-o-x11</a> · <a href="https://github.com/akii-technologies">akii-technologies</a> · <a href="https://github.com/Berry-hcy">Berry-hcy</a> · <a href="https://github.com/geonode-fleet-agents">geonode-fleet-agents</a> · <a href="https://github.com/lamama9">lamama9</a> · <a href="https://github.com/BlueSkyID666">BlueSkyID666</a></sub>
+  <sub>Contributors: <a href="https://github.com/Kayvan-Zahiri">Kayvan-Zahiri</a> · <a href="https://github.com/fendouai">fendouai</a> · <a href="https://github.com/futurearrived">futurearrived</a> · <a href="https://github.com/happynocode">happynocode</a> · <a href="https://github.com/InsightFactoryAPP">InsightFactoryAPP</a> · <a href="https://github.com/pranshuchittora">pranshuchittora</a> · <a href="https://github.com/yumaheymans">yumaheymans</a> · <a href="https://github.com/f-o-x11">f-o-x11</a> · <a href="https://github.com/akii-technologies">akii-technologies</a> · <a href="https://github.com/Berry-hcy">Berry-hcy</a> · <a href="https://github.com/geonode-fleet-agents">geonode-fleet-agents</a> · <a href="https://github.com/lamama9">lamama9</a> · <a href="https://github.com/BlueSkyID666">BlueSkyID666</a> · <a href="https://github.com/djmoonlitse-gif">djmoonlitse-gif</a></sub>
 </p>
