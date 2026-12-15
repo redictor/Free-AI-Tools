@@ -449,6 +449,14 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Rating:** 8.9/10
 - **Link:** https://www.wolframalpha.com
 
+### 42b. Health Vietnam
+- **Category:** Clinical reference, calculators & Remote MCP
+- **Best for:** evidence-based health lookup, blood-test unit conversion, nutrition & clinical scores
+- **Why use it:** Health Vietnam pairs a 15-language health reference directory with 41 free, browser-private clinical calculators and screeners (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, lipids, PHQ-9/GAD-7) plus 5 installable Agent Skills (`SKILL.md`) and a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`). Free and CC BY 4.0 with no account or API key required; for educational and informational use only, not medical diagnosis.
+- **Rating:**
+- **Link:** https://healthvietnam.com/en/tools<br>
+[Thanks [pluginmd](https://github.com/pluginmd)]
+
 ---
 
 ## Productivity & Automation
