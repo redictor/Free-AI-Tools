@@ -449,6 +449,14 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Rating:** 8.9/10
 - **Link:** https://www.wolframalpha.com
 
+### 42b. Health Vietnam MCP
+- **Category:** Health Reference & Remote MCP
+- **Best for:** Connecting AI agents to deterministic health calculators, medical guides, and methodology lookups without an API key
+- **Why use it:** Health Vietnam provides a free, zero-auth Remote MCP server (`https://healthvietnam.com/mcp`) alongside browser-local web calculators (`healthvietnam.com/en/tools`, which compute locally in the browser) and installable `SKILL.md` workflows. For example, an agent can call `get_clinical_methodology` or `calculate_health_metric` to retrieve cited formulas (such as WHO Asia-Pacific BMI cutoffs or CKD-EPI 2021 eGFR) and multilingual medical guide links instead of estimating clinical equations in prose. Note that remote MCP calls send tool arguments to Health Vietnam's server (do not submit personally identifiable health information), and all outputs are educational reference only, not medical advice.
+- **Rating:**
+- **Link:** https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md<br>
+[Thanks [pluginmd](https://github.com/pluginmd)]
+
 ---
 
 ## Productivity & Automation
