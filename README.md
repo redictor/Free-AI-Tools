@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/tools-51-2ea44f?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=24292e" alt="Tools">
+  <img src="https://img.shields.io/badge/tools-52-2ea44f?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=24292e" alt="Tools">
   <img src="https://img.shields.io/github/stars/redictor/Free-AI-Tools?style=for-the-badge&logo=github&logoColor=white&labelColor=24292e&color=f1c40f" alt="GitHub stars">
   <img src="https://img.shields.io/github/last-commit/redictor/Free-AI-Tools?style=for-the-badge&logo=git&logoColor=white&labelColor=24292e&color=8e44ad" alt="Last commit">
   <a href="https://github.com/redictor/Free-AI-Tools/issues/new?template=tool-suggestion.yml">
@@ -529,6 +529,15 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Rating:** 8.4/10
 - **Link:** https://outliner.tana.inc/
 
+### 49. ReMynd
+- **Category:** Desktop activity history and AI agent memory
+- **Best for:** finding what you saw on screen and giving Codex or Claude Code context from past work
+- **Why use it:** The free plan includes screen capture, local history search, and access for external agents via MCP on macOS 15+ (Apple silicon) and Windows 11. History stays on your device by default, but automatic call summaries send transcripts to ReMynd’s cloud AI unless disabled. Cloud backup and sync are not included in Free.
+- **Rating:** 8.2/10
+- **Link:** https://remyndai.com/ · [Free plan](https://remyndai.com/pricing/)
+
+[Thanks [uda-eth](https://github.com/uda-eth)]
+
 ---
 
 ## Extra Useful Tools
@@ -536,9 +545,9 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="48-characterai"></a>
 <a name="47-characterai"></a>
 <a name="56-characterai"></a>
-<a name="50-characterai"></a>
+<a name="49-characterai"></a>
 
-### 49. Character.AI
+### 50. Character.AI
 - **Category:** Conversational AI (18+)
 - **Best for:** entertainment, roleplay, interactive storytelling
 - **Why use it:** Character.AI is built around roleplay and creative interaction with AI characters rather than productivity. Open-ended chats are available to adults only; users under 18 lost access in late 2025.
@@ -548,9 +557,9 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="49-poe"></a>
 <a name="48-poe"></a>
 <a name="57-poe"></a>
-<a name="51-poe"></a>
+<a name="50-poe"></a>
 
-### 50. Poe
+### 51. Poe
 - **Category:** AI platform
 - **Best for:** trying multiple models in one place
 - **Why use it:** Poe is convenient because it gives you access to different models without making you jump between multiple separate tools. It is especially useful for comparison, experimentation, and casual multi-model use.
@@ -560,9 +569,9 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="50-pi"></a>
 <a name="49-pi"></a>
 <a name="58-pi"></a>
-<a name="52-pi"></a>
+<a name="51-pi"></a>
 
-### 51. Pi
+### 52. Pi
 - **Category:** Conversational AI
 - **Best for:** friendly, low-pressure everyday conversation
 - **Why use it:** Pi is designed for friendly, low-pressure conversations. It also supports notes, to-dos, and reminders.
@@ -610,5 +619,5 @@ Please keep submissions:
 
 <p align="center">
   Made by <a href="https://github.com/redictor">redictor</a> · 2026<br>
-  <sub>Contributors: <a href="https://github.com/Kayvan-Zahiri">Kayvan-Zahiri</a> · <a href="https://github.com/fendouai">fendouai</a> · <a href="https://github.com/futurearrived">futurearrived</a> · <a href="https://github.com/happynocode">happynocode</a> · <a href="https://github.com/InsightFactoryAPP">InsightFactoryAPP</a> · <a href="https://github.com/pranshuchittora">pranshuchittora</a> · <a href="https://github.com/yumaheymans">yumaheymans</a> · <a href="https://github.com/f-o-x11">f-o-x11</a> · <a href="https://github.com/akii-technologies">akii-technologies</a> · <a href="https://github.com/Berry-hcy">Berry-hcy</a> · <a href="https://github.com/geonode-fleet-agents">geonode-fleet-agents</a> · <a href="https://github.com/lamama9">lamama9</a> · <a href="https://github.com/BlueSkyID666">BlueSkyID666</a> · <a href="https://github.com/djmoonlitse-gif">djmoonlitse-gif</a></sub>
+  <sub>Contributors: <a href="https://github.com/Kayvan-Zahiri">Kayvan-Zahiri</a> · <a href="https://github.com/fendouai">fendouai</a> · <a href="https://github.com/futurearrived">futurearrived</a> · <a href="https://github.com/happynocode">happynocode</a> · <a href="https://github.com/InsightFactoryAPP">InsightFactoryAPP</a> · <a href="https://github.com/pranshuchittora">pranshuchittora</a> · <a href="https://github.com/yumaheymans">yumaheymans</a> · <a href="https://github.com/f-o-x11">f-o-x11</a> · <a href="https://github.com/akii-technologies">akii-technologies</a> · <a href="https://github.com/Berry-hcy">Berry-hcy</a> · <a href="https://github.com/geonode-fleet-agents">geonode-fleet-agents</a> · <a href="https://github.com/lamama9">lamama9</a> · <a href="https://github.com/BlueSkyID666">BlueSkyID666</a> · <a href="https://github.com/djmoonlitse-gif">djmoonlitse-gif</a> · <a href="https://github.com/uda-eth">uda-eth</a></sub>
 </p>
