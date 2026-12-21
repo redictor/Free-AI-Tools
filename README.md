@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/tools-52-2ea44f?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=24292e" alt="Tools">
+  <img src="https://img.shields.io/badge/tools-53-2ea44f?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=24292e" alt="Tools">
   <img src="https://img.shields.io/github/stars/redictor/Free-AI-Tools?style=for-the-badge&logo=github&logoColor=white&labelColor=24292e&color=f1c40f" alt="GitHub stars">
   <img src="https://img.shields.io/github/last-commit/redictor/Free-AI-Tools?style=for-the-badge&logo=git&logoColor=white&labelColor=24292e&color=8e44ad" alt="Last commit">
   <a href="https://github.com/redictor/Free-AI-Tools/issues/new?template=tool-suggestion.yml">
@@ -449,6 +449,15 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Rating:** 8.9/10
 - **Link:** https://www.wolframalpha.com
 
+### 43. Health Vietnam MCP
+- **Category:** Health Reference & Remote MCP
+- **Best for:** Connecting AI agents to deterministic health calculators, medical guides, and methodology lookups without an API key
+- **Why use it:** Health Vietnam provides a free, zero-auth Remote MCP server (`https://healthvietnam.com/mcp`) alongside browser-local web calculators (`healthvietnam.com/en/tools`, which compute locally in the browser) and installable `SKILL.md` workflows. For example, an agent can call `get_clinical_methodology` or `calculate_health_metric` to retrieve cited formulas (such as WHO Asia-Pacific BMI cutoffs or CKD-EPI 2021 eGFR) and multilingual medical guide links instead of estimating clinical equations in prose. Note that remote MCP calls send tool arguments to Health Vietnam's server (do not submit personally identifiable health information), and all outputs are educational reference only, not medical advice.
+- **Rating:** Not rated
+- **Link:** https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md
+
+[Thanks [pluginmd](https://github.com/pluginmd)]
+
 ---
 
 ## Productivity & Automation
@@ -456,9 +465,10 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="42-zapier"></a>
 <a name="41-zapier"></a>
 <a name="49-zapier"></a>
-<a name="44-zapier"></a>
 
-### 43. Zapier
+<a name="43-zapier"></a>
+
+### 44. Zapier
 - **Category:** Automation
 - **Best for:** connecting apps and automating tasks
 - **Why use it:** Zapier is useful because it removes repetitive work without needing heavy technical skills. It is a practical choice for connecting common apps and saving time on routine processes that would otherwise be manual.
@@ -468,9 +478,10 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="43-make"></a>
 <a name="42-make"></a>
 <a name="50-make"></a>
-<a name="45-make"></a>
 
-### 44. Make
+<a name="44-make"></a>
+
+### 45. Make
 - **Category:** Automation
 - **Best for:** visual workflow building
 - **Why use it:** Make is powerful for people who want more flexibility in how automations are built. It is a good choice when you want workflows that are more visual and customizable than simple one-step connections.
@@ -480,9 +491,10 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="44-chatsequel"></a>
 <a name="43-chatsequel"></a>
 <a name="51-chatsequel"></a>
-<a name="46-chatsequel"></a>
 
-### 45. ChatSequel
+<a name="45-chatsequel"></a>
+
+### 46. ChatSequel
 - **Category:** ChatGPT workflow extension
 - **Best for:** automatic conversation continuation, long chats, context handoff
 - **Why use it:** ChatSequel is a free Chrome extension that automatically continues ChatGPT conversations after a customizable delay. It offers per-tab controls, continuation limits, and a context handoff feature for starting new chats. No ads, but it still follows ChatGPT's usage limits.
@@ -493,9 +505,10 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="45-taskade"></a>
 <a name="44-taskade"></a>
 <a name="52-taskade"></a>
-<a name="47-taskade"></a>
 
-### 46. Taskade
+<a name="46-taskade"></a>
+
+### 47. Taskade
 - **Category:** Productivity
 - **Best for:** task management, outlines, collaboration
 - **Why use it:** Taskade combines project planning and collaboration with tools to build apps. The free plan covers basic projects and hosting for up to three apps. Published apps stay live if you run out of AI credits. Free users can earn AI credits through referrals or social actions, but there is no automatic monthly refill.
@@ -505,9 +518,10 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="46-mem"></a>
 <a name="45-mem"></a>
 <a name="53-mem"></a>
-<a name="48-mem"></a>
 
-### 47. Mem
+<a name="47-mem"></a>
+
+### 48. Mem
 
 > ⚠️ **Mem shuts down on January 15, 2027.** Notes become read-only on December 18, 2026. [Export your notes](https://help.mem.ai/migration) before access ends.
 
@@ -520,16 +534,19 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="47-tana-outliner"></a>
 <a name="46-tana-outliner"></a>
 <a name="54-tana"></a>
-<a name="49-tana-outliner"></a>
 
-### 48. Tana Outliner
+<a name="48-tana-outliner"></a>
+
+### 49. Tana Outliner
 - **Category:** Knowledge management
 - **Best for:** structured notes and workflows
 - **Why use it:** Tana is a strong option for people who like building structured systems around their thinking. It is especially useful for advanced note-takers, researchers, and people who treat information organization as part of their workflow.
 - **Rating:** 8.4/10
 - **Link:** https://outliner.tana.inc/
 
-### 49. ReMynd
+<a name="49-remynd"></a>
+
+### 50. ReMynd
 - **Category:** Desktop activity history and AI agent memory
 - **Best for:** finding what you saw on screen and giving Codex or Claude Code context from past work
 - **Why use it:** The free plan includes screen capture, local history search, and access for external agents via MCP on macOS 15+ (Apple silicon) and Windows 11. History stays on your device by default, but automatic call summaries send transcripts to ReMynd’s cloud AI unless disabled. Cloud backup and sync are not included in Free.
@@ -547,7 +564,9 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="56-characterai"></a>
 <a name="49-characterai"></a>
 
-### 50. Character.AI
+<a name="50-characterai"></a>
+
+### 51. Character.AI
 - **Category:** Conversational AI (18+)
 - **Best for:** entertainment, roleplay, interactive storytelling
 - **Why use it:** Character.AI is built around roleplay and creative interaction with AI characters rather than productivity. Open-ended chats are available to adults only; users under 18 lost access in late 2025.
@@ -559,7 +578,9 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="57-poe"></a>
 <a name="50-poe"></a>
 
-### 51. Poe
+<a name="51-poe"></a>
+
+### 52. Poe
 - **Category:** AI platform
 - **Best for:** trying multiple models in one place
 - **Why use it:** Poe is convenient because it gives you access to different models without making you jump between multiple separate tools. It is especially useful for comparison, experimentation, and casual multi-model use.
@@ -571,7 +592,9 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="58-pi"></a>
 <a name="51-pi"></a>
 
-### 52. Pi
+<a name="52-pi"></a>
+
+### 53. Pi
 - **Category:** Conversational AI
 - **Best for:** friendly, low-pressure everyday conversation
 - **Why use it:** Pi is designed for friendly, low-pressure conversations. It also supports notes, to-dos, and reminders.
@@ -619,5 +642,5 @@ Please keep submissions:
 
 <p align="center">
   Made by <a href="https://github.com/redictor">redictor</a> · 2026<br>
-  <sub>Contributors: <a href="https://github.com/Kayvan-Zahiri">Kayvan-Zahiri</a> · <a href="https://github.com/fendouai">fendouai</a> · <a href="https://github.com/futurearrived">futurearrived</a> · <a href="https://github.com/happynocode">happynocode</a> · <a href="https://github.com/InsightFactoryAPP">InsightFactoryAPP</a> · <a href="https://github.com/pranshuchittora">pranshuchittora</a> · <a href="https://github.com/yumaheymans">yumaheymans</a> · <a href="https://github.com/f-o-x11">f-o-x11</a> · <a href="https://github.com/akii-technologies">akii-technologies</a> · <a href="https://github.com/Berry-hcy">Berry-hcy</a> · <a href="https://github.com/geonode-fleet-agents">geonode-fleet-agents</a> · <a href="https://github.com/lamama9">lamama9</a> · <a href="https://github.com/BlueSkyID666">BlueSkyID666</a> · <a href="https://github.com/djmoonlitse-gif">djmoonlitse-gif</a> · <a href="https://github.com/uda-eth">uda-eth</a></sub>
+  <sub>Contributors: <a href="https://github.com/Kayvan-Zahiri">Kayvan-Zahiri</a> · <a href="https://github.com/fendouai">fendouai</a> · <a href="https://github.com/futurearrived">futurearrived</a> · <a href="https://github.com/happynocode">happynocode</a> · <a href="https://github.com/InsightFactoryAPP">InsightFactoryAPP</a> · <a href="https://github.com/pranshuchittora">pranshuchittora</a> · <a href="https://github.com/yumaheymans">yumaheymans</a> · <a href="https://github.com/f-o-x11">f-o-x11</a> · <a href="https://github.com/akii-technologies">akii-technologies</a> · <a href="https://github.com/Berry-hcy">Berry-hcy</a> · <a href="https://github.com/geonode-fleet-agents">geonode-fleet-agents</a> · <a href="https://github.com/lamama9">lamama9</a> · <a href="https://github.com/BlueSkyID666">BlueSkyID666</a> · <a href="https://github.com/djmoonlitse-gif">djmoonlitse-gif</a> · <a href="https://github.com/uda-eth">uda-eth</a> · <a href="https://github.com/pluginmd">pluginmd</a></sub>
 </p>
