@@ -607,7 +607,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 - **Category:** General AI assistant
 - **Best for:** chat, coding help, reasoning with tools
-- **Why use it:** Free cloud AI assistant by Seb AI Inc with no sign-up, offering S1 Mini, S1, S1 Pro, S2, Coder and S3 models with tools and reasoning; just S3 is premium, and S4/S4.1 are trained by Seb AI Inc.
+- **Why use it:** Free cloud AI assistant by Seb AI Inc with no sign-up, offering free S1 Mini, S1, S1 Pro, S2, Coder and S3 models with tools and reasoning; S4/S4.1 are premium and trained by Seb AI Inc.
 - **Link:** https://sebaioffical.lovable.app
 
 ---
