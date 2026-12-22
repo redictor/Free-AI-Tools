@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/tools-53-2ea44f?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=24292e" alt="Tools">
+  <img src="https://img.shields.io/badge/tools-54-2ea44f?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=24292e" alt="Tools">
   <img src="https://img.shields.io/github/stars/redictor/Free-AI-Tools?style=for-the-badge&logo=github&logoColor=white&labelColor=24292e&color=f1c40f" alt="GitHub stars">
   <img src="https://img.shields.io/github/last-commit/redictor/Free-AI-Tools?style=for-the-badge&logo=git&logoColor=white&labelColor=24292e&color=8e44ad" alt="Last commit">
   <a href="https://github.com/redictor/Free-AI-Tools/issues/new?template=tool-suggestion.yml">
@@ -600,6 +600,15 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Why use it:** Pi is designed for friendly, low-pressure conversations. It also supports notes, to-dos, and reminders.
 - **Rating:** 8.0/10
 - **Link:** https://hey.pi.ai/
+
+---
+
+### 54. Seb AI
+
+- **Category:** General AI assistant
+- **Best for:** chat, coding help, reasoning with tools
+- **Why use it:** Free cloud AI assistant by Seb AI Inc with no sign-up, offering S1 Mini, S1, S1 Pro, S2, Coder and S3 models with tools and reasoning; just S3 is premium, and S4/S4.1 are trained by Seb AI Inc.
+- **Link:** https://sebaioffical.lovable.app
 
 ---
 
