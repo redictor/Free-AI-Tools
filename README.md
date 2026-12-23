@@ -86,15 +86,17 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 ### 7. Seb AI
 - **Category:** General AI assistant
 - **Best for:** chat, coding help, reasoning with tools
-- **Why use it:** Free plan with unlimited messages on the free models (S1 Mini, S1, S1 Pro, S2, Coder and S3) plus 12 premium-model messages per day (premium models: S4 and S4.1). The same free access is available without signing in, so no sign-up is needed to try it.
-- **Rating:** 8.5/10
-- **Link:** https://sebaioffical.lovable.app
-- **Documentation:** https://sebaioffical.lovable.app/docs
-- **Terms:** https://sebaioffical.lovable.app/terms
+- **Why use it:** Seb AI offers web chat with unlimited messages on free models and up to 12 premium-model messages per day. According to the developer, the same allowance is available without signing in. API credits are not included in the Free plan.
+- **Rating:** Not rated
+- **Link:** https://sebaioffical.lovable.app · [Documentation](https://sebaioffical.lovable.app/docs) · [Terms](https://sebaioffical.lovable.app/terms)
+
+[Thanks [UnknownXExploits](https://github.com/UnknownXExploits)]
 
 ---
 
 ## Writing
+
+<a name="7-grammarly"></a>
 
 ### 8. Grammarly
 - **Category:** Writing assistant
@@ -102,6 +104,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Why use it:** Grammarly is one of the easiest ways to improve your writing without changing your workflow. It helps catch mistakes, tighten up sentences, and make your writing sound more polished in emails, documents, and professional communication.
 - **Rating:** 9.0/10
 - **Link:** https://www.grammarly.com
+
+<a name="8-resumeai"></a>
 
 ### 9. ResumeAI
 - **Category:** Resume / ATS
@@ -111,6 +115,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://withresumeai.com/<br>
 [Thanks [Kayvan Zahiri](https://github.com/Kayvan-Zahiri)]
 
+<a name="9-carejobs-ai-career-tools"></a>
+
 ### 10. CareJobs AI Career Tools
 - **Category:** AI career writing tools
 - **Best for:** healthcare resumes, cover letters, interview preparation
@@ -119,6 +125,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://carejobs.now/tools<br>
 [Thanks [yumaheymans](https://github.com/yumaheymans)]
 
+<a name="10-quillbot"></a>
+
 ### 11. QuillBot
 - **Category:** Rewriting tool
 - **Best for:** paraphrasing, rewriting drafts
@@ -126,7 +134,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Rating:** 8.6/10
 - **Link:** https://quillbot.com
 
-<a name="12-copyai"></a>
+
+<a name="11-copyai"></a>
 
 ### 12. Copy.ai
 - **Category:** GTM AI platform
@@ -137,6 +146,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="14-wordtune"></a>
 
+<a name="12-wordtune"></a>
+
 ### 13. Wordtune
 - **Category:** Writing assistant
 - **Best for:** improving tone and readability
@@ -145,6 +156,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://www.wordtune.com
 
 <a name="15-humanize-text"></a>
+
+<a name="13-humanize-text"></a>
 
 ### 14. Humanize-Text
 - **Category:** Open-source writing toolkit
@@ -160,6 +173,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="16-midjourney"></a>
 
+<a name="14-midjourney"></a>
+
 ### 15. Midjourney
 [Attention please! Paid plans only: from $10/month]
 - **Category:** Image generation
@@ -170,6 +185,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="17-leonardo-ai"></a>
 
+<a name="15-leonardo-ai"></a>
+
 ### 16. Leonardo AI
 - **Category:** Image generation
 - **Best for:** design assets, concept art, game visuals
@@ -178,6 +195,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://leonardo.ai
 
 <a name="18-adobe-firefly"></a>
+
+<a name="16-adobe-firefly"></a>
 
 ### 17. Adobe Firefly
 - **Category:** Design AI
@@ -188,6 +207,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="19-canva"></a>
 
+<a name="17-canva"></a>
+
 ### 18. Canva
 - **Category:** Design platform
 - **Best for:** social posts, simple graphics, quick designs
@@ -196,6 +217,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://www.canva.com
 
 <a name="20-ideogram"></a>
+
+<a name="18-ideogram"></a>
 
 ### 19. Ideogram
 - **Category:** Image generation
@@ -206,6 +229,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="21-playground"></a>
 
+<a name="19-playground"></a>
+
 ### 20. Playground
 - **Category:** AI design platform
 - **Best for:** template-based graphics with AI image generation
@@ -214,6 +239,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://playgroundai.com/design
 
 <a name="23-reletter"></a>
+
+<a name="20-reletter"></a>
 
 ### 21. Reletter
 - **Category:** AI image text editor
@@ -229,6 +256,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="26-capcut"></a>
 
+<a name="21-capcut"></a>
+
 ### 22. CapCut
 - **Category:** Video editor
 - **Best for:** editing short-form content
@@ -238,6 +267,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="27-descript"></a>
 
+<a name="22-descript"></a>
+
 ### 23. Descript
 - **Category:** Video and podcast editing
 - **Best for:** editing by text, screen recordings, voice cleanup
@@ -246,6 +277,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://www.descript.com
 
 <a name="28-synthesia"></a>
+
+<a name="23-synthesia"></a>
 
 ### 24. Synthesia
 - **Category:** AI avatar video
@@ -260,6 +293,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="29-elevenlabs"></a>
 
+<a name="24-elevenlabs"></a>
+
 ### 25. ElevenLabs
 - **Category:** Voice AI
 - **Best for:** text-to-speech, voiceovers
@@ -268,6 +303,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://elevenlabs.io
 
 <a name="30-otter"></a>
+
+<a name="25-otter"></a>
 
 ### 26. Otter
 - **Category:** Transcription
@@ -278,6 +315,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="32-suno"></a>
 
+<a name="26-suno"></a>
+
 ### 27. Suno
 - **Category:** AI music
 - **Best for:** generating songs and music ideas
@@ -286,6 +325,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://suno.com
 
 <a name="33-auphonic"></a>
+
+<a name="27-auphonic"></a>
 
 ### 28. Auphonic
 - **Category:** Audio enhancement
@@ -300,6 +341,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="34-github-copilot"></a>
 
+<a name="28-github-copilot"></a>
+
 ### 29. GitHub Copilot
 - **Category:** Coding assistant
 - **Best for:** code suggestions, boilerplate, productivity
@@ -308,6 +351,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://github.com/features/copilot
 
 <a name="35-cursor"></a>
+
+<a name="29-grok-build-formerly-cursor"></a>
 
 ### 30. Grok Build (formerly Cursor)
 - **Category:** AI code editor
@@ -318,6 +363,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="37-devin-desktop-formerly-windsurf--codeium"></a>
 
+<a name="30-devin-desktop-formerly-windsurf--codeium"></a>
+
 ### 31. Devin Desktop (formerly Windsurf / Codeium)
 - **Category:** AI code editor
 - **Best for:** agentic coding, managing local and cloud coding agents
@@ -327,6 +374,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="38-yylo"></a>
 
+<a name="31-yylo"></a>
+
 ### 32. YYLO
 - **Category:** Open-source coding agent orchestrator (CLI)
 - **Best for:** orchestrating CLI coding agents with validation and merge boundaries
@@ -334,6 +383,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Rating:** Community project
 - **Link:** https://github.com/yylo-dev/yylo<br>
 [Thanks [InsightFactoryAPP](https://github.com/InsightFactoryAPP)]
+
+<a name="32-orkas"></a>
 
 ### 33. Orkas
 - **Category:** Open-source desktop workspace for AI agents
@@ -346,6 +397,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="32-agent-qa"></a>
 <a name="39-agent-qa"></a>
 
+<a name="33-agent-qa"></a>
+
 ### 34. Agent QA
 - **Category:** AI testing tool for web and mobile apps
 - **Best for:** checking app user flows after code changes
@@ -356,6 +409,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="33-deedpage"></a>
 <a name="40-deedpage"></a>
+
+<a name="34-deedpage"></a>
 
 ### 35. deed.page
 - **Category:** Static hosting for AI agents
@@ -368,6 +423,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="34-akii-seo--ai-search-optimizer"></a>
 <a name="41-akii-seo--ai-search-optimizer"></a>
 
+<a name="35-akii-seo--ai-search-optimizer"></a>
+
 ### 36. Akii SEO & AI Search Optimizer
 - **Category:** Open-source SEO toolkit for Claude Code
 - **Best for:** website audits, SEO optimization, content planning
@@ -378,6 +435,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="35-geonode-mcp-server"></a>
 <a name="42-geonode-mcp-server"></a>
+
+<a name="36-geonode-mcp-server"></a>
 
 ### 37. Geonode MCP Server
 - **Category:** Web scraping MCP server
@@ -390,6 +449,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 ---
 
 ## Marketing & Sales
+
+<a name="37-fairvalid-mcp"></a>
 
 ### 38. FairValid MCP
 - **Category:** Email verification and work-contact discovery
@@ -407,6 +468,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="36-gemini-notebook-formerly-notebooklm"></a>
 <a name="43-gemini-notebook-formerly-notebooklm"></a>
 
+<a name="38-gemini-notebook-formerly-notebooklm"></a>
+
 ### 39. Gemini Notebook (formerly NotebookLM)
 - **Category:** Research assistant
 - **Best for:** working with your own notes and sources
@@ -417,6 +480,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="38-elicit"></a>
 <a name="37-elicit"></a>
 <a name="44-elicit"></a>
+
+<a name="39-elicit"></a>
 
 ### 40. Elicit
 - **Category:** Research tool
@@ -429,6 +494,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="38-consensus"></a>
 <a name="45-consensus"></a>
 
+<a name="40-consensus"></a>
+
 ### 41. Consensus
 - **Category:** Research search engine
 - **Best for:** evidence-based questions and academic topics
@@ -439,6 +506,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="40-chatpdf"></a>
 <a name="39-chatpdf"></a>
 <a name="46-chatpdf"></a>
+
+<a name="41-chatpdf"></a>
 
 ### 42. ChatPDF
 - **Category:** PDF assistant
@@ -451,12 +520,16 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="40-wolfram-alpha"></a>
 <a name="47-wolfram-alpha"></a>
 
+<a name="42-wolfram-alpha"></a>
+
 ### 43. Wolfram Alpha
 - **Category:** Computational knowledge engine
 - **Best for:** math, data, technical queries
 - **Why use it:** Wolfram Alpha is especially strong for questions that need computation instead of conversation. It is a dependable tool for math, formulas, structured facts, and technical lookups where accuracy matters more than style.
 - **Rating:** 8.9/10
 - **Link:** https://www.wolframalpha.com
+
+<a name="43-health-vietnam-mcp"></a>
 
 ### 44. Health Vietnam MCP
 - **Category:** Health Reference & Remote MCP
@@ -477,6 +550,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="43-zapier"></a>
 
+<a name="44-zapier"></a>
+
 ### 45. Zapier
 - **Category:** Automation
 - **Best for:** connecting apps and automating tasks
@@ -490,6 +565,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="44-make"></a>
 
+<a name="45-make"></a>
+
 ### 46. Make
 - **Category:** Automation
 - **Best for:** visual workflow building
@@ -502,6 +579,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="51-chatsequel"></a>
 
 <a name="45-chatsequel"></a>
+
+<a name="46-chatsequel"></a>
 
 ### 47. ChatSequel
 - **Category:** ChatGPT workflow extension
@@ -517,6 +596,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="46-taskade"></a>
 
+<a name="47-taskade"></a>
+
 ### 48. Taskade
 - **Category:** Productivity
 - **Best for:** task management, outlines, collaboration
@@ -529,6 +610,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="53-mem"></a>
 
 <a name="47-mem"></a>
+
+<a name="48-mem"></a>
 
 ### 49. Mem
 
@@ -546,6 +629,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="48-tana-outliner"></a>
 
+<a name="49-tana-outliner"></a>
+
 ### 50. Tana Outliner
 - **Category:** Knowledge management
 - **Best for:** structured notes and workflows
@@ -554,6 +639,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://outliner.tana.inc/
 
 <a name="49-remynd"></a>
+
+<a name="50-remynd"></a>
 
 ### 51. ReMynd
 - **Category:** Desktop activity history and AI agent memory
@@ -575,6 +662,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="50-characterai"></a>
 
+<a name="51-characterai"></a>
+
 ### 52. Character.AI
 - **Category:** Conversational AI (18+)
 - **Best for:** entertainment, roleplay, interactive storytelling
@@ -588,6 +677,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="50-poe"></a>
 
 <a name="51-poe"></a>
+
+<a name="52-poe"></a>
 
 ### 53. Poe
 - **Category:** AI platform
@@ -603,6 +694,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="52-pi"></a>
 
+<a name="53-pi"></a>
+
 ### 54. Pi
 - **Category:** Conversational AI
 - **Best for:** friendly, low-pressure everyday conversation
@@ -611,7 +704,6 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://hey.pi.ai/
 
 ---
-
 
 ## How This List Is Organized
 
