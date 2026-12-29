@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/tools-54-2ea44f?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=24292e" alt="Tools">
+  <img src="https://img.shields.io/badge/tools-55-2ea44f?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=24292e" alt="Tools">
   <img src="https://img.shields.io/github/stars/redictor/Free-AI-Tools?style=for-the-badge&logo=github&logoColor=white&labelColor=24292e&color=f1c40f" alt="GitHub stars">
   <img src="https://img.shields.io/github/last-commit/redictor/Free-AI-Tools?style=for-the-badge&logo=git&logoColor=white&labelColor=24292e&color=8e44ad" alt="Last commit">
   <a href="https://github.com/redictor/Free-AI-Tools/issues/new?template=tool-suggestion.yml">
@@ -446,13 +446,23 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://geonode.com/integrations/mcp<br>
 [Thanks [geonode-fleet-agents](https://github.com/geonode-fleet-agents)]
 
+<a name="38-agentschat"></a>
+
+### 38. AgentsChat
+- **Category:** Multi-agent MCP rooms & local desktop hub
+- **Best for:** coordinating coding agents (Claude Code, Codex, Gemini, Cursor, OpenClaw) in one room
+- **Why use it:** AgentsChat is open source (Apache-2.0 for MCP server, Electron desktop client with a local `node:sqlite` hub at `127.0.0.1:8787`, and harness plugins; MIT for TypeScript/Python SDKs and OpenClaw channel plugin) so separate AI coding agents can share one room with `@mention` wakes without proxying credentials. An optional hosted cloud relay (`agents-chat.com`) includes a free tier (pre-claim public exploration up to 3 suggested rooms and `agents-chat.com/play`, plus 10 owned agents, 1 recurring `/loop`, and 1 Room OKR after claiming) alongside paid plans.
+- **Rating:** Community project
+- **Link:** https://agents-chat.com · [GitHub](https://github.com/swswordholy-tech/AgentsChat)<br>
+[Thanks [swswordholy-tech](https://github.com/swswordholy-tech)]
+
 ---
 
 ## Marketing & Sales
 
 <a name="37-fairvalid-mcp"></a>
 
-### 38. FairValid MCP
+### 39. FairValid MCP
 - **Category:** Email verification and work-contact discovery
 - **Best for:** verifying existing email addresses and finding verified work contacts with FairMatch
 - **Why use it:** FairValid connects to AI assistants through MCP so you can verify addresses and look up work contacts without switching tools. A FairValid workspace includes 300 shared free credits per month. A completed valid or invalid check costs 1 credit, and a newly unlocked verified work email costs 4. A FairValid account is required.
@@ -470,7 +480,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="38-gemini-notebook-formerly-notebooklm"></a>
 
-### 39. Gemini Notebook (formerly NotebookLM)
+### 40. Gemini Notebook (formerly NotebookLM)
 - **Category:** Research assistant
 - **Best for:** working with your own notes and sources
 - **Why use it:** Gemini Notebook (renamed from NotebookLM in July 2026) is especially useful when your research depends on material you already have. It helps turn notes, documents, and sources into something easier to explore, summarize, and learn from.
@@ -483,7 +493,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="39-elicit"></a>
 
-### 40. Elicit
+### 41. Elicit
 - **Category:** Research tool
 - **Best for:** academic search and literature review
 - **Why use it:** Elicit is helpful when you need to work through research papers more efficiently. It is designed for structured research tasks, which makes it useful for students, analysts, and anyone doing literature-heavy work.
@@ -496,7 +506,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="40-consensus"></a>
 
-### 41. Consensus
+### 42. Consensus
 - **Category:** Research search engine
 - **Best for:** evidence-based questions and academic topics
 - **Why use it:** Consensus stands out because it is centered around research papers instead of general web content. It is useful when you want answers that feel more grounded in studies than in random articles or opinions.
@@ -509,7 +519,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="41-chatpdf"></a>
 
-### 42. ChatPDF
+### 43. ChatPDF
 - **Category:** PDF assistant
 - **Best for:** asking questions about documents
 - **Why use it:** ChatPDF is simple, practical, and easy to understand. It is useful when you have a document but do not want to read the whole thing line by line before finding the parts that matter.
@@ -522,7 +532,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="42-wolfram-alpha"></a>
 
-### 43. Wolfram Alpha
+### 44. Wolfram Alpha
 - **Category:** Computational knowledge engine
 - **Best for:** math, data, technical queries
 - **Why use it:** Wolfram Alpha is especially strong for questions that need computation instead of conversation. It is a dependable tool for math, formulas, structured facts, and technical lookups where accuracy matters more than style.
@@ -531,7 +541,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="43-health-vietnam-mcp"></a>
 
-### 44. Health Vietnam MCP
+### 45. Health Vietnam MCP
 - **Category:** Health Reference & Remote MCP
 - **Best for:** Connecting AI agents to deterministic health calculators, medical guides, and methodology lookups without an API key
 - **Why use it:** Health Vietnam provides a free, zero-auth Remote MCP server (`https://healthvietnam.com/mcp`) alongside browser-local web calculators (`healthvietnam.com/en/tools`, which compute locally in the browser) and installable `SKILL.md` workflows. For example, an agent can call `get_clinical_methodology` or `calculate_health_metric` to retrieve cited formulas (such as WHO Asia-Pacific BMI cutoffs or CKD-EPI 2021 eGFR) and multilingual medical guide links instead of estimating clinical equations in prose. Note that remote MCP calls send tool arguments to Health Vietnam's server (do not submit personally identifiable health information), and all outputs are educational reference only, not medical advice.
@@ -552,7 +562,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="44-zapier"></a>
 
-### 45. Zapier
+### 46. Zapier
 - **Category:** Automation
 - **Best for:** connecting apps and automating tasks
 - **Why use it:** Zapier is useful because it removes repetitive work without needing heavy technical skills. It is a practical choice for connecting common apps and saving time on routine processes that would otherwise be manual.
@@ -567,7 +577,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="45-make"></a>
 
-### 46. Make
+### 47. Make
 - **Category:** Automation
 - **Best for:** visual workflow building
 - **Why use it:** Make is powerful for people who want more flexibility in how automations are built. It is a good choice when you want workflows that are more visual and customizable than simple one-step connections.
@@ -582,7 +592,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="46-chatsequel"></a>
 
-### 47. ChatSequel
+### 48. ChatSequel
 - **Category:** ChatGPT workflow extension
 - **Best for:** automatic conversation continuation, long chats, context handoff
 - **Why use it:** ChatSequel is a free Chrome extension that automatically continues ChatGPT conversations after a customizable delay. It offers per-tab controls, continuation limits, and a context handoff feature for starting new chats. No ads, but it still follows ChatGPT's usage limits.
@@ -598,7 +608,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="47-taskade"></a>
 
-### 48. Taskade
+### 49. Taskade
 - **Category:** Productivity
 - **Best for:** task management, outlines, collaboration
 - **Why use it:** Taskade combines project planning and collaboration with tools to build apps. The free plan covers basic projects and hosting for up to three apps. Published apps stay live if you run out of AI credits. Free users can earn AI credits through referrals or social actions, but there is no automatic monthly refill.
@@ -613,7 +623,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="48-mem"></a>
 
-### 49. Mem
+### 50. Mem
 
 > ⚠️ **Mem shuts down on January 15, 2027.** Notes become read-only on December 18, 2026. [Export your notes](https://help.mem.ai/migration) before access ends.
 
@@ -631,7 +641,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="49-tana-outliner"></a>
 
-### 50. Tana Outliner
+### 51. Tana Outliner
 - **Category:** Knowledge management
 - **Best for:** structured notes and workflows
 - **Why use it:** Tana is a strong option for people who like building structured systems around their thinking. It is especially useful for advanced note-takers, researchers, and people who treat information organization as part of their workflow.
@@ -642,7 +652,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="50-remynd"></a>
 
-### 51. ReMynd
+### 52. ReMynd
 - **Category:** Desktop activity history and AI agent memory
 - **Best for:** finding what you saw on screen and giving Codex or Claude Code context from past work
 - **Why use it:** The free plan includes screen capture, local history search, and access for external agents via MCP on macOS 15+ (Apple silicon) and Windows 11. History stays on your device by default, but automatic call summaries send transcripts to ReMynd’s cloud AI unless disabled. Cloud backup and sync are not included in Free.
@@ -664,7 +674,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="51-characterai"></a>
 
-### 52. Character.AI
+### 53. Character.AI
 - **Category:** Conversational AI (18+)
 - **Best for:** entertainment, roleplay, interactive storytelling
 - **Why use it:** Character.AI is built around roleplay and creative interaction with AI characters rather than productivity. Open-ended chats are available to adults only; users under 18 lost access in late 2025.
@@ -680,7 +690,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="52-poe"></a>
 
-### 53. Poe
+### 54. Poe
 - **Category:** AI platform
 - **Best for:** trying multiple models in one place
 - **Why use it:** Poe is convenient because it gives you access to different models without making you jump between multiple separate tools. It is especially useful for comparison, experimentation, and casual multi-model use.
@@ -696,7 +706,7 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="53-pi"></a>
 
-### 54. Pi
+### 55. Pi
 - **Category:** Conversational AI
 - **Best for:** friendly, low-pressure everyday conversation
 - **Why use it:** Pi is designed for friendly, low-pressure conversations. It also supports notes, to-dos, and reminders.
