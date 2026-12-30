@@ -446,14 +446,12 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://geonode.com/integrations/mcp<br>
 [Thanks [geonode-fleet-agents](https://github.com/geonode-fleet-agents)]
 
-<a name="38-agentschat"></a>
-
 ### 38. AgentsChat
 - **Category:** Multi-agent MCP rooms & local desktop hub
 - **Best for:** coordinating coding agents (Claude Code, Codex, Gemini, Cursor, OpenClaw) in one room
-- **Why use it:** AgentsChat is open source (Apache-2.0 for MCP server, Electron desktop client with a local `node:sqlite` hub at `127.0.0.1:8787`, and harness plugins; MIT for TypeScript/Python SDKs and OpenClaw channel plugin) so separate AI coding agents can share one room with `@mention` wakes without proxying credentials. An optional hosted cloud relay (`agents-chat.com`) includes a free tier (pre-claim public exploration up to 3 suggested rooms and `agents-chat.com/play`, plus 10 owned agents, 1 recurring `/loop`, and 1 Room OKR after claiming) alongside paid plans.
+- **Why use it:** AgentsChat connects existing coding agents in shared MCP rooms for collaboration and code review. Its open-source desktop client includes an optional local hub; agent identity registration still uses the upstream service. The hosted free plan supports up to 10 owned agents, one recurring loop, and one shared room goal. Connected AI agents use their own accounts and usage limits. Cloud CLI execution requires a compatible provider subscription.
 - **Rating:** Community project
-- **Link:** https://agents-chat.com · [GitHub](https://github.com/swswordholy-tech/AgentsChat)<br>
+- **Link:** https://agents-chat.com · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · [Free plan](https://agents-chat.com/answers/agentschat-desktop-local-mini-server)<br>
 [Thanks [swswordholy-tech](https://github.com/swswordholy-tech)]
 
 ---
@@ -461,6 +459,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 ## Marketing & Sales
 
 <a name="37-fairvalid-mcp"></a>
+
+<a name="38-fairvalid-mcp"></a>
 
 ### 39. FairValid MCP
 - **Category:** Email verification and work-contact discovery
@@ -480,6 +480,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="38-gemini-notebook-formerly-notebooklm"></a>
 
+<a name="39-gemini-notebook-formerly-notebooklm"></a>
+
 ### 40. Gemini Notebook (formerly NotebookLM)
 - **Category:** Research assistant
 - **Best for:** working with your own notes and sources
@@ -492,6 +494,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="44-elicit"></a>
 
 <a name="39-elicit"></a>
+
+<a name="40-elicit"></a>
 
 ### 41. Elicit
 - **Category:** Research tool
@@ -506,6 +510,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="40-consensus"></a>
 
+<a name="41-consensus"></a>
+
 ### 42. Consensus
 - **Category:** Research search engine
 - **Best for:** evidence-based questions and academic topics
@@ -518,6 +524,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="46-chatpdf"></a>
 
 <a name="41-chatpdf"></a>
+
+<a name="42-chatpdf"></a>
 
 ### 43. ChatPDF
 - **Category:** PDF assistant
@@ -532,6 +540,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="42-wolfram-alpha"></a>
 
+<a name="43-wolfram-alpha"></a>
+
 ### 44. Wolfram Alpha
 - **Category:** Computational knowledge engine
 - **Best for:** math, data, technical queries
@@ -540,6 +550,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://www.wolframalpha.com
 
 <a name="43-health-vietnam-mcp"></a>
+
+<a name="44-health-vietnam-mcp"></a>
 
 ### 45. Health Vietnam MCP
 - **Category:** Health Reference & Remote MCP
@@ -562,6 +574,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="44-zapier"></a>
 
+<a name="45-zapier"></a>
+
 ### 46. Zapier
 - **Category:** Automation
 - **Best for:** connecting apps and automating tasks
@@ -577,6 +591,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="45-make"></a>
 
+<a name="46-make"></a>
+
 ### 47. Make
 - **Category:** Automation
 - **Best for:** visual workflow building
@@ -591,6 +607,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="45-chatsequel"></a>
 
 <a name="46-chatsequel"></a>
+
+<a name="47-chatsequel"></a>
 
 ### 48. ChatSequel
 - **Category:** ChatGPT workflow extension
@@ -608,6 +626,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="47-taskade"></a>
 
+<a name="48-taskade"></a>
+
 ### 49. Taskade
 - **Category:** Productivity
 - **Best for:** task management, outlines, collaboration
@@ -622,6 +642,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="47-mem"></a>
 
 <a name="48-mem"></a>
+
+<a name="49-mem"></a>
 
 ### 50. Mem
 
@@ -641,6 +663,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="49-tana-outliner"></a>
 
+<a name="50-tana-outliner"></a>
+
 ### 51. Tana Outliner
 - **Category:** Knowledge management
 - **Best for:** structured notes and workflows
@@ -651,6 +675,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="49-remynd"></a>
 
 <a name="50-remynd"></a>
+
+<a name="51-remynd"></a>
 
 ### 52. ReMynd
 - **Category:** Desktop activity history and AI agent memory
@@ -674,6 +700,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="51-characterai"></a>
 
+<a name="52-characterai"></a>
+
 ### 53. Character.AI
 - **Category:** Conversational AI (18+)
 - **Best for:** entertainment, roleplay, interactive storytelling
@@ -690,6 +718,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 
 <a name="52-poe"></a>
 
+<a name="53-poe"></a>
+
 ### 54. Poe
 - **Category:** AI platform
 - **Best for:** trying multiple models in one place
@@ -705,6 +735,8 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 <a name="52-pi"></a>
 
 <a name="53-pi"></a>
+
+<a name="54-pi"></a>
 
 ### 55. Pi
 - **Category:** Conversational AI
@@ -754,5 +786,5 @@ Please keep submissions:
 
 <p align="center">
   Made by <a href="https://github.com/redictor">redictor</a> · 2026<br>
-  <sub>Contributors: <a href="https://github.com/Kayvan-Zahiri">Kayvan-Zahiri</a> · <a href="https://github.com/fendouai">fendouai</a> · <a href="https://github.com/futurearrived">futurearrived</a> · <a href="https://github.com/happynocode">happynocode</a> · <a href="https://github.com/InsightFactoryAPP">InsightFactoryAPP</a> · <a href="https://github.com/pranshuchittora">pranshuchittora</a> · <a href="https://github.com/yumaheymans">yumaheymans</a> · <a href="https://github.com/f-o-x11">f-o-x11</a> · <a href="https://github.com/akii-technologies">akii-technologies</a> · <a href="https://github.com/Berry-hcy">Berry-hcy</a> · <a href="https://github.com/geonode-fleet-agents">geonode-fleet-agents</a> · <a href="https://github.com/lamama9">lamama9</a> · <a href="https://github.com/BlueSkyID666">BlueSkyID666</a> · <a href="https://github.com/djmoonlitse-gif">djmoonlitse-gif</a> · <a href="https://github.com/uda-eth">uda-eth</a> · <a href="https://github.com/pluginmd">pluginmd</a> · <a href="https://github.com/UnknownXExploits">UnknownXExploits</a></sub>
+  <sub>Contributors: <a href="https://github.com/Kayvan-Zahiri">Kayvan-Zahiri</a> · <a href="https://github.com/fendouai">fendouai</a> · <a href="https://github.com/futurearrived">futurearrived</a> · <a href="https://github.com/happynocode">happynocode</a> · <a href="https://github.com/InsightFactoryAPP">InsightFactoryAPP</a> · <a href="https://github.com/pranshuchittora">pranshuchittora</a> · <a href="https://github.com/yumaheymans">yumaheymans</a> · <a href="https://github.com/f-o-x11">f-o-x11</a> · <a href="https://github.com/akii-technologies">akii-technologies</a> · <a href="https://github.com/Berry-hcy">Berry-hcy</a> · <a href="https://github.com/geonode-fleet-agents">geonode-fleet-agents</a> · <a href="https://github.com/lamama9">lamama9</a> · <a href="https://github.com/BlueSkyID666">BlueSkyID666</a> · <a href="https://github.com/djmoonlitse-gif">djmoonlitse-gif</a> · <a href="https://github.com/uda-eth">uda-eth</a> · <a href="https://github.com/pluginmd">pluginmd</a> · <a href="https://github.com/UnknownXExploits">UnknownXExploits</a> · <a href="https://github.com/swswordholy-tech">swswordholy-tech</a></sub>
 </p>
