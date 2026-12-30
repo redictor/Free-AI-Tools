@@ -460,6 +460,13 @@ So I made this one: a short, practical list of AI tools that are actually worth 
 - **Link:** https://fairvalid.com/help/mcp<br>
 [Thanks [djmoonlitse-gif](https://github.com/djmoonlitse-gif)]
 
+### Staila AI Visibility Checker
+- **Category:** AI search visibility check
+- **Best for:** seeing whether ChatGPT, Gemini and Claude name your brand
+- **Why use it:** Staila asks ChatGPT, Gemini and Claude five buyer questions about your category, counts how many of the 15 answers name your brand, and lists the brands named instead. It is free and needs a working email. One run is a snapshot, so repeat checks can differ.
+- **Rating:** Not rated
+- **Link:** https://staila.app/ai-visibility-checker?utm_source=github-redictor&utm_medium=github&utm_campaign=staila
+
 ---
 
 ## Research & Learning
